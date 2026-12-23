@@ -1,46 +1,29 @@
-# Olá, eu sou o Wellison (Manno) 👋
+# Wellison Oliveira — Support Technician / Helpdesk in Portuguese
 
-Brasileiro a viver em Castelo Branco, Portugal 🇧🇷 → 🇵🇹. Trabalho em três frentes que se reforçam:
+Suporte técnico/helpdesk em português que constrói as próprias ferramentas.
+Castelo Branco, Portugal · aberto a remoto e Espanha.
 
-- **Agropecuária** — cerca de oito anos de experiência entre Brasil e Portugal (bovinos, ovinos e suínos, incluindo engorda e maternidade suína), com formação em Medicina Veterinária no Brasil.
-- **Helpdesk e suporte remoto em português** — suporte técnico por telefone, chat e acesso remoto, documentação e levantamento de requisitos.
-- **Tecnologia e automação** — aplicações web e móveis práticas, muitas nascidas de problemas reais do campo e do dia a dia; pós-graduação em Inovação, Transformação Digital e E-GOV.
+Trabalho com suporte por telefone, chat e acesso remoto, suporte aplicacional e documentação de processos — com **HL7**, **SAP** e **SQL**. Diagnostico com método, comunico com clareza com o utilizador e documento para o próximo não começar do zero.
 
-🌐 **Portfólio:** [mannowell.github.io/Portifolio](https://mannowell.github.io/Portifolio/)
+## Start here
 
-## 🌐 Apps web publicados
+- [**Portfólio**](https://mannowell.github.io/Portifolio/) — cartão de visita, projetos e experiência.
+- [**ClinicWeb**](https://github.com/mannowell/ClinicWeb) — gestão de clínica: clientes, prontuários e vacinas (Node/Express + PostgreSQL). Liga ao meu foco em saúde digital e HL7.
+- [**Canivete Suíço**](https://canivete-suico-rho.vercel.app) — utilitários do dia a dia com APIs públicas, instalável como PWA. [Código](https://github.com/mannowell/canivete-suico)
+- [**RoteirizAI**](https://github.com/mannowell/RoteirizAI) — planeamento de viagens com IA e dados reais de voos e hotéis.
 
-Aplicações reais, no ar e instaláveis como PWA:
+## Stack
 
-| App | O que faz | Código |
-|---|---|---|
-| [**Canivete Suíço**](https://canivete-suico-rho.vercel.app) | Utilitários do dia a dia com APIs públicas | [canivete-suico](https://github.com/mannowell/canivete-suico) |
-| [**Cardápio**](https://cardapio-rho-nine.vercel.app) | Planeamento de refeições a partir de uma base de alimentos | [Cardapio](https://github.com/mannowell/Cardapio) |
-| [**Cinéfilo**](https://cinefilo-gules.vercel.app) | Gestão pessoal de filmes e séries | [Cinefilo](https://github.com/mannowell/Cinefilo) |
-| [**Filmes**](https://filmes-lyart.vercel.app) | Catálogo de filmes (TMDB) e lista pessoal | [Filmes](https://github.com/mannowell/Filmes) |
-| [**CastraPet**](https://castrapet-six.vercel.app) | Cadastro para campanhas de castração de animais | — |
+- **Suporte:** Help Desk · Suporte remoto e aplicacional · HL7 · SAP · SQL · Troubleshooting · Documentação técnica
+- **Web:** HTML · CSS · JavaScript · React · Node.js · Express · PWA
+- **Dados e automação:** PostgreSQL · SQLite · Python · Docker · Linux · n8n
 
-## 🚀 Projetos em destaque
+## Foco atual
 
-| Projeto | Descrição |
-|---|---|
-| [**suinos**](https://github.com/mannowell/suinos) | 🐷 Gestão de granjas suínas: app móvel, painel web e API (ração, pavilhões, saúde e vacinação) |
-| [**AgroStock**](https://github.com/mannowell/AgroStock) | 🌾 Stock de insumos agropecuários, orçamentos e pedidos (Flask + SQLite) |
-| [**ClinicWeb**](https://github.com/mannowell/ClinicWeb) | 🩺 Gestão de clínica veterinária: clientes, prontuários e vacinas (Node/Express + PostgreSQL) |
-| [**RoteirizAI**](https://github.com/mannowell/RoteirizAI) | ✈️ Planeamento de viagens com IA, voos e hotéis reais |
-| [**compras**](https://github.com/mannowell/compras) | 🛒 Monorepo de listas de compras (Ionic + Vue, Expo, React) |
-| [**financas**](https://github.com/mannowell/financas) | 💰 Monorepo de finanças pessoais: mobile, web e backend |
-| [**imigracao-pt-es**](https://github.com/mannowell/imigracao-pt-es) | 🛂 Ferramentas e guias de imigração Portugal → Espanha |
+HL7/FHIR, automação de suporte e aplicações web práticas e instaláveis.
 
-## 🧰 Stack
+## Contacto
 
-- **Frontend:** JavaScript · TypeScript · React · React Native / Expo · Ionic + Vue · PWA
-- **Backend:** Node.js · Express · Python (Flask, Django) · SQLite · PostgreSQL
-- **Infraestrutura e automação:** Docker · Linux · n8n · bots Telegram · GitHub Actions
-
-## 📫 Contacto
-
+- LinkedIn: [wellison-nascimento](https://www.linkedin.com/in/w-n-oliver/)
 - Portfólio: [mannowell.github.io/Portifolio](https://mannowell.github.io/Portifolio/)
-- LinkedIn: [wellison-nascimento](https://www.linkedin.com/in/wellison-nascimento-79ba6b65)
-- Instagram: [@mannowell](https://www.instagram.com/mannowell/)
-- Email: mannofama@gmail.com
+- Português nativo · espanhol funcional · inglês instrumental
