@@ -1,46 +1,37 @@
-# Olá, eu sou o Wellison (Manno) 👋
+# Wellison Oliveira — Support Specialist / Helpdesk in Portuguese
 
-Brasileiro a viver em Castelo Branco, Portugal 🇧🇷 → 🇵🇹. Trabalho em três frentes que se reforçam:
+Remote support specialist who builds practical web tools and uses AI assistants in real daily work.
+Based in Castelo Branco, Portugal · open to remote work and Spain.
 
-- **Agropecuária** — cerca de oito anos de experiência entre Brasil e Portugal (bovinos, ovinos e suínos, incluindo engorda e maternidade suína), com formação em Medicina Veterinária no Brasil.
-- **Helpdesk e suporte remoto em português** — suporte técnico por telefone, chat e acesso remoto, documentação e levantamento de requisitos.
-- **Tecnologia e automação** — aplicações web e móveis práticas, muitas nascidas de problemas reais do campo e do dia a dia; pós-graduação em Inovação, Transformação Digital e E-GOV.
+I support users by email, chat, phone and remote access: I reproduce problems step by step, solve or escalate with evidence, and document clearly so the next person does not start from zero. My background includes application support, systems documentation and requirements gathering, with **HL7**, **SAP** and **SQL**.
 
-🌐 **Portfólio:** [mannowell.github.io/Portifolio](https://mannowell.github.io/Portifolio/)
+## Start here
 
-## 🌐 Apps web publicados
+- [**Portfolio**](https://mannowell.github.io/Portifolio/) — projects, experience and published work.
+- [**Água**](https://agua-ten.vercel.app) — published, installable PWA built from a real everyday need. [Code](https://github.com/mannowell/agua)
+- [**Canivete Suíço**](https://canivete-suico-rho.vercel.app) — everyday utilities using public APIs, installable as a PWA. [Code](https://github.com/mannowell/canivete-suico)
+- [**RoteirizAI**](https://github.com/mannowell/RoteirizAI) — AI-assisted travel planning with real flight and hotel data.
+- [**ClinicWeb**](https://github.com/mannowell/ClinicWeb) — clinic management system: clients, records and vaccines (Node/Express + PostgreSQL), connected to my digital-health and HL7 focus.
 
-Aplicações reais, no ar e instaláveis como PWA:
+## What I bring to support teams
 
-| App | O que faz | Código |
-|---|---|---|
-| [**Canivete Suíço**](https://canivete-suico-rho.vercel.app) | Utilitários do dia a dia com APIs públicas | [canivete-suico](https://github.com/mannowell/canivete-suico) |
-| [**Cardápio**](https://cardapio-rho-nine.vercel.app) | Planeamento de refeições a partir de uma base de alimentos | [Cardapio](https://github.com/mannowell/Cardapio) |
-| [**Cinéfilo**](https://cinefilo-gules.vercel.app) | Gestão pessoal de filmes e séries | [Cinefilo](https://github.com/mannowell/Cinefilo) |
-| [**Filmes**](https://filmes-lyart.vercel.app) | Catálogo de filmes (TMDB) e lista pessoal | [Filmes](https://github.com/mannowell/Filmes) |
-| [**CastraPet**](https://castrapet-six.vercel.app) | Cadastro para campanhas de castração de animais | — |
+- Clear, warm written answers and careful problem reproduction
+- Help-desk and application support across chat, email, phone and remote access
+- Technical documentation, help content and feedback loops to product teams
+- Daily, practical use of AI assistants for research, documentation, automation and troubleshooting
+- HL7 healthcare-integration knowledge, SAP training and SQL/Oracle familiarity
 
-## 🚀 Projetos em destaque
+## Stack
 
-| Projeto | Descrição |
-|---|---|
-| [**suinos**](https://github.com/mannowell/suinos) | 🐷 Gestão de granjas suínas: app móvel, painel web e API (ração, pavilhões, saúde e vacinação) |
-| [**AgroStock**](https://github.com/mannowell/AgroStock) | 🌾 Stock de insumos agropecuários, orçamentos e pedidos (Flask + SQLite) |
-| [**ClinicWeb**](https://github.com/mannowell/ClinicWeb) | 🩺 Gestão de clínica veterinária: clientes, prontuários e vacinas (Node/Express + PostgreSQL) |
-| [**RoteirizAI**](https://github.com/mannowell/RoteirizAI) | ✈️ Planeamento de viagens com IA, voos e hotéis reais |
-| [**compras**](https://github.com/mannowell/compras) | 🛒 Monorepo de listas de compras (Ionic + Vue, Expo, React) |
-| [**financas**](https://github.com/mannowell/financas) | 💰 Monorepo de finanças pessoais: mobile, web e backend |
-| [**imigracao-pt-es**](https://github.com/mannowell/imigracao-pt-es) | 🛂 Ferramentas e guias de imigração Portugal → Espanha |
+- **Support:** Help Desk · Application Support · HL7 · SAP · SQL · Troubleshooting · Technical Documentation
+- **Web:** HTML · CSS · JavaScript · TypeScript · React · Node.js · Express · PWA
+- **Data and automation:** PostgreSQL · SQLite · Python · Docker · Linux · n8n · GitHub Actions
 
-## 🧰 Stack
+## Languages
 
-- **Frontend:** JavaScript · TypeScript · React · React Native / Expo · Ionic + Vue · PWA
-- **Backend:** Node.js · Express · Python (Flask, Django) · SQLite · PostgreSQL
-- **Infraestrutura e automação:** Docker · Linux · n8n · bots Telegram · GitHub Actions
+Brazilian Portuguese native · functional Spanish · English B1 in reading and writing, basic conversation improving.
 
-## 📫 Contacto
+## Contact
 
-- Portfólio: [mannowell.github.io/Portifolio](https://mannowell.github.io/Portifolio/)
-- LinkedIn: [wellison-nascimento](https://www.linkedin.com/in/wellison-nascimento-79ba6b65)
-- Instagram: [@mannowell](https://www.instagram.com/mannowell/)
-- Email: mannofama@gmail.com
+- LinkedIn: [linkedin.com/in/w-n-oliver](https://www.linkedin.com/in/w-n-oliver/)
+- Portfolio: [mannowell.github.io/Portifolio](https://mannowell.github.io/Portifolio/)
